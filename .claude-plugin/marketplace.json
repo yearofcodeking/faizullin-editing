@@ -1,0 +1,14 @@
+{
+  "name": "faizullin-editing",
+  "description": "Набор для монтажа видео в Claude Code: нарезка по словам, расшифровка, субтитры, графика поверх записи, музыка и звуки.",
+  "owner": {
+    "name": "faizullin studio"
+  },
+  "plugins": [
+    {
+      "name": "faizullin-editing",
+      "source": "./plugins/faizullin-editing",
+      "description": "Монтаж видео разговором: video-use (нарезка и сборка), groq-whisper (расшифровка), embedded-captions (субтитры), talking-head-recut (графика поверх записи), media-use (музыка, звуки, цветокор)."
+    }
+  ]
+}

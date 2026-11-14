@@ -1,0 +1,8 @@
+{
+  "name": "faizullin-editing",
+  "version": "1.0.0",
+  "description": "Монтаж видео в Claude Code: video-use (нарезка по словам, цветокор, оверлеи), groq-whisper (расшифровка со временем слов), embedded-captions (субтитры), talking-head-recut (графика поверх записи), media-use (музыка, звуки, картинки, цветокор).",
+  "author": { "name": "faizullin studio" },
+  "license": "MIT",
+  "keywords": ["video", "editing", "montage", "subtitles", "whisper", "монтаж", "видео", "субтитры"]
+}
